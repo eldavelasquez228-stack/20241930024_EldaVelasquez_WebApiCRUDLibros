@@ -1,0 +1,107 @@
+[
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.CategoriasController",
+    "Method": "GetAll",
+    "RelativePath": "api/Categorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.CategoriasController",
+    "Method": "Create",
+    "RelativePath": "api/Categorias",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "_20241930024_EldaVelasquez_WebApiCRUDLibros.Application.DTOs.CrearCategoriaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.ElementosController",
+    "Method": "GetAll",
+    "RelativePath": "api/Elementos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.ElementosController",
+    "Method": "Create",
+    "RelativePath": "api/Elementos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "_20241930024_EldaVelasquez_WebApiCRUDLibros.Application.DTOs.CrearElementoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.ElementosController",
+    "Method": "GetById",
+    "RelativePath": "api/Elementos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.ElementosController",
+    "Method": "Update",
+    "RelativePath": "api/Elementos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "_20241930024_EldaVelasquez_WebApiCRUDLibros.Application.DTOs.ActualizarElementoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "_20241930024_EldaVelasquez_WebApiCRUDLibros.WebApi.Controllers.ElementosController",
+    "Method": "Delete",
+    "RelativePath": "api/Elementos/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
